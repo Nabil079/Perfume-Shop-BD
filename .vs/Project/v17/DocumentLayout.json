@@ -1,0 +1,673 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nabil\\Desktop\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\repos\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\repos\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\ef\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\ef\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\ef\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\ef\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\ef\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\ef\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\repos\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\repos\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\ef\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\ef\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Migrations\\20260121022549_FixPrecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project\\PerfumeshopBd.DAL\\Migrations\\20260121022549_FixPrecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Migrations\\20260121022243_AddUserPassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project\\PerfumeshopBd.DAL\\Migrations\\20260121022243_AddUserPassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\repos\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\repos\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\perfumeshopbd.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\perfumeshopbd.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\perfumeshopbd.api.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\perfumeshopbd.api.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\project.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\project.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\repos\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\repos\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\bll.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\bll.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.dal\\dal.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.dal\\dal.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\perfumeshopbd.bll\\mapperconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\perfumeshopbd.bll\\mapperconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nabil\\Desktop\\Project\\Project\\Migrations\\20260120210903_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project\\Migrations\\20260120210903_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|c:\\users\\nabil\\desktop\\project\\project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{989331F3-7DD6-42E4-ABC9-E647861B89F9}|Project\\Project.csproj|solutionrelative:project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\DTOs\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\DTOs\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\DTOs\\ProductDTO.cs",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\DTOs\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:17:19.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:16:55.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\EF\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\Models\\User.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\EF\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:22:27.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Repos\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\ProductRepository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Repos\\ProductRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:42:01.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\ApplicationDbcontext.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\EF\\ApplicationDbcontext.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\ApplicationDbcontext.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\EF\\ApplicationDbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:49:08.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\EF\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\Models\\Product.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\EF\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:22:15.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwBcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T00:29:32.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\DTOs\\OrderDTO.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\DTOs\\OrderDTO.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\DTOs\\OrderDTO.cs",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\DTOs\\OrderDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:17:31.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T00:43:07.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Repos\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\UserRepository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Repos\\UserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAWwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:42:17.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\EF\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\EF\\Models\\Order.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\EF\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:28:58.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:00:20.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\DataAccessFactory.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:49:27.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:36:42.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260121022549_FixPrecision.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Migrations\\20260121022549_FixPrecision.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Migrations\\20260121022549_FixPrecision.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Migrations\\20260121022549_FixPrecision.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Migrations\\20260121022549_FixPrecision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T02:25:49.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260121022243_AddUserPassword.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Migrations\\20260121022243_AddUserPassword.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Migrations\\20260121022243_AddUserPassword.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Migrations\\20260121022243_AddUserPassword.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Migrations\\20260121022243_AddUserPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T02:22:44.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\Services\\OrderService.cs",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:33:05.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\Services\\UserService.cs",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:32:16.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Repos\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\OrderRepository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Repos\\OrderRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAWwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:42:38.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Program.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T00:47:41.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T00:43:54.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Project",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\Project.csproj",
+              "RelativeDocumentMoniker": "Project\\Project.csproj",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\Project.csproj",
+              "RelativeToolTip": "Project\\Project.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T01:21:47.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PerfumeshopBd.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T01:26:18.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PerfumeshopBd.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\PerfumeshopBd.Api.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T01:26:45.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Project",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\Project.csproj",
+              "RelativeDocumentMoniker": "Project\\Project.csproj",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\Project.csproj",
+              "RelativeToolTip": "Project\\Project.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T23:19:02.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\Services\\ProductService.cs",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\Services\\ProductService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:32:51.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\appsettings.json",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-21T00:46:40.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:37:06.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:36:12.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\Repository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Repos\\Repository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Repos\\Repository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Repos\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T22:28:31.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:37:05.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:42:51.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\BLL.csproj",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\BLL.csproj",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T23:11:59.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "Project\\PerfumeshopBd.DAL\\DAL.csproj",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeshopBd.DAL\\DAL.csproj",
+              "RelativeToolTip": "Project\\PerfumeshopBd.DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T23:06:00.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MapperConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\MapperConfig.cs",
+              "RelativeDocumentMoniker": "Project\\PerfumeShopBd.BLL\\MapperConfig.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\PerfumeShopBd.BLL\\MapperConfig.cs",
+              "RelativeToolTip": "Project\\PerfumeShopBd.BLL\\MapperConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T22:57:41.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Project\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\WeatherForecast.cs",
+              "RelativeToolTip": "Project\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:14:16.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20260120210903_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\Migrations\\20260120210903_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Project\\Migrations\\20260120210903_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\Migrations\\20260120210903_InitialCreate.cs",
+              "RelativeToolTip": "Project\\Migrations\\20260120210903_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:09:03.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\appsettings.json",
+              "RelativeDocumentMoniker": "Project\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nabil\\Desktop\\Project\\Project\\appsettings.json",
+              "RelativeToolTip": "Project\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T16:05:59.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
